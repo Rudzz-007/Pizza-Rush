@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pizza Rush — Fresh from the oven</title>
+<link rel="preload" href="anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<body>
+<header><a class="logo" href="#home" aria-label="Pizza Rush home"><svg viewBox="0 0 68 48" width="60" fill="currentColor"><path d="M27 5Q49 1 65 22L59 26Q48 11 24 12ZM23 15Q45 14 56 28L12 44Z"/><path stroke="currentColor" stroke-width="3" d="M4 20H21M0 27H18M7 34H15"/><g fill="var(--red)"><circle cx="30" cy="22" r="4"/><circle cx="40" cy="28" r="3.5"/><circle cx="23" cy="33" r="3"/></g></svg>Pizza Rush</a>
+<nav><a href="#menu">Menu</a><a href="#dough">Our dough</a><a href="#faq">FAQs</a></nav>
+<button id="bag"><svg width="21" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16l1 15H3zM8 10V6a4 4 0 0 1 8 0v4"/></svg>Cart <b id="count">0</b></button></header>
+<main id="home">
+<section class="hero">
+<h1><svg viewBox="0 0 1200 310" preserveAspectRatio="none" aria-label="Pizza Rush"><text x="51" y="289" textLength="1110" lengthAdjust="spacingAndGlyphs" transform="skewX(-8) translate(17 0)">PIZZA RUSH</text></svg></h1>
+<div class="stage"><img id="pie" src="0.webp" alt="Pepperoni Rush" draggable="false"></div>
+<img class="leaf one" src="basil.webp" alt=""><img class="leaf two" src="basil.webp" alt=""><img class="leaf three" src="basil.webp" alt="">
+<div class="burst"><small>FROM</small><strong id="price">₹449</strong></div>
+<div class="info"><div class="label"><i></i> Featured pizza</div><h2 id="name">Pepperoni Rush</h2><button class="cta" id="add">Add to cart <span>+</span></button></div>
+<a class="scroll" href="#menu"><span></span>Scroll to explore</a>
+<div class="controls"><div class="track"><b id="page">01</b><div><i id="bar"></i></div>10</div><div class="buttons"><button aria-label="Previous pizza" id="prev">‹</button><button id="play" aria-label="Pause slideshow">Ⅱ</button><button aria-label="Next pizza" id="next">›</button></div></div>
+</section>
+<div class="tape"><div></div></div>
+<section id="menu" class="block"><h2>Our menu</h2><div id="filters" aria-label="Filter pizzas" role="group"></div><p id="empty" hidden></p><div id="list"></div></section>
+<section id="dough" class="block"><img src="1.webp" alt="Margherita pizza"><div><h2>Our dough</h2><p>Flour, water, yeast and salt. A slow rise gives the crust its airy pockets. We stretch each base by hand, leaving a thick rim to bubble and char in the oven.</p><a class="cta" href="#menu">Pick a pizza</a></div></section>
+<section id="faq" class="block"><h2>FAQs</h2>
+<details><summary>Which pizzas are vegetarian?</summary>Choose Veg in the menu to see all seven vegetarian options. Pepperoni Rush, BBQ Chicken and Chilli Chicken contain meat.</details>
+<details><summary>What sizes can I order?</summary>Choose a 10-inch regular or a 12-inch large from the menu. The featured pizza button adds a regular.</details>
+<details><summary>Can I place a real order?</summary>This is a demo storefront. You can try the cart and checkout without sending an order or making a payment.</details></section>
+</main><footer>Pizza Rush <a href="#home">Back to top</a></footer>
+<dialog id="drawer"><button class="close" aria-label="Close cart" onclick="drawer.close()">×</button><div id="content"></div></dialog>
+<div id="notice" role="status"></div>
+<script src="app.js"></script></body></html>
