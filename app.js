@@ -17,7 +17,7 @@ let paused=reduce,auto,visible=true,holding=false
 const play=$('#play')
 function schedule(){
  clearTimeout(auto)
- if(!paused&&visible&&!holding&&!document.hidden&&!drawer.open)auto=setTimeout(()=>change(1),5500)
+ if(!paused&&visible&&!holding&&!document.hidden&&!drawer.open)auto=setTimeout(()=>change(1),2500)
 }
 function toggle(){
  play.textContent=paused?'▶︎':'Ⅱ'
